@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "DiseaseModuleIdentification"
+type: software
+abstract: "Code and data for finding small, disease-relevant modules in heterogeneous human gene and protein networks, developed on the DREAM Disease Module Identification challenge."
+authors:
+  - given-names: "Beethika"
+    family-names: "Tripathi"
+  - given-names: "Srinivasan"
+    family-names: "Parthasarathy"
+  - given-names: "Himanshu"
+    family-names: "Sinha"
+  - given-names: "Karthik"
+    family-names: "Raman"
+  - given-names: "Balaraman"
+    family-names: "Ravindran"
+repository-code: "https://github.com/RamanLab/DiseaseModuleIdentification"
+url: "https://ramanlab.github.io/software/diseasemoduleidentification/"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Adapting Community Detection Algorithms for Disease Module Identification in Heterogeneous Biological Networks"
+  authors:
+    - given-names: "Beethika"
+      family-names: "Tripathi"
+    - given-names: "Srinivasan"
+      family-names: "Parthasarathy"
+    - given-names: "Himanshu"
+      family-names: "Sinha"
+    - given-names: "Karthik"
+      family-names: "Raman"
+    - given-names: "Balaraman"
+      family-names: "Ravindran"
+  journal: "Frontiers in Genetics"
+  year: 2019
+  volume: "10"
+  start: "164"
+  doi: "10.3389/fgene.2019.00164"
+
